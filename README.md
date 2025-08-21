@@ -1,7 +1,7 @@
 <!-- ### Hi there 👋
 
 
-**ByeongHunKim/ByeongHunKim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**kimsj3592//kimsj3592/** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
       
 * * *       
@@ -24,7 +24,7 @@ Here are some ideas to get you started: -->
 
 <div align="center">
     <a href="#"><img alt="kimsj3592's Github Stats" src="https://github-readme-stats.vercel.app/api?username=kimsj3592&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117&title_color=5ce1e6&icon_color=5ce1e6" height="200"/></a>
-    <a href="#"><img alt="SeungJoo's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimsj3592&langs_count=10&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=5ce1e6&icon_color=5ce1e6" height="200"/></a>
+    <a href="#"><img alt="kimsj3592's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kimsj3592&langs_count=10&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=5ce1e6&icon_color=5ce1e6" height="200"/></a>
     <br/>
 <!--     <a href="#"><img alt="ByeongHunKim's Algorithm level" src="http://mazassumnida.wtf/api/v2/generate_badge?boj=hunsman" height="200"/></a>
     <br/> -->
